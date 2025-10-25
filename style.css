@@ -1,0 +1,124 @@
+body {
+    /*  first lesson */
+    background-color: cyan;
+
+}
+
+header {
+    /*  first lesson */
+    background-color: blueviolet;
+
+}
+
+nav {
+    /*  first lesson */
+    background-color: deepskyblue;
+
+}
+
+#intro {
+    /*  first lesson */
+    background-color: blue;
+    /* second lesson */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main_section_content h2 {
+    /*  first lesson */
+    background-color: black;
+/* second lesson */ 
+font-family: Arial, Helvetica, sans-serif;
+}
+   
+#bestsellers,
+footer {
+    /*  first lesson */
+    background-color: azure;
+
+}
+
+header,
+nav,
+#intro,
+#main_section,
+#bestsellers,
+footer {
+    /* first lesson */
+    border: 1px solid black;
+}
+
+header,
+nav,
+#main_section {
+    /* first lesson */
+    border: 10px;
+
+}
+
+header h1 {
+    /* first lesson */
+    color: white;
+    /* second lesson */
+    font-size: 50px; font-family: Arial, Helvetica, sans-serif;
+}
+
+h2,
+p {
+    /* first lesson */
+    color: violet
+}
+
+table,
+th,
+td {
+    /* first lesson */
+    border: 1px solid black
+}
+
+tr:last-child {
+    /* first lesson */
+    color: red;
+
+}
+
+footer p:first-child span {
+    /* first lesson */
+    color: hotpink;
+
+}
+
+.teacher_info {
+    /* first lesson */
+    border: 1px solid;
+    border-radius: 5px;
+
+}
+
+button {
+    /* first lesson */
+    background-color: greenyellow;
+    /* second lesson */
+    font-size: 20px; 
+    font-weight: bold;
+}
+/* second lesson */
+ul{
+    list-style-type: none;
+}
+li a{
+    text-decoration: none;
+    color: blue;
+    font-size: 20px;
+    font-weight: 600; 
+}
+li a:hover {
+    color: red;
+}
+p {
+  font-size: 18px;  
+}
+h3 {
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: underline;
+}
